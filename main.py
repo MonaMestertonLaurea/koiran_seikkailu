@@ -54,7 +54,7 @@ class Koiraseikkailu:
         else:
             print("Luita ei löytynyt tällä kertaa. Etsi uudelleen!")
 
-    # --- Repun sisällön näyttö ---
+    # --- Repun sisältö ---
     def nayta_salkku(self):
         print("\n=== Seikkailijan tiedot ===")
         print("Pisteet yhteensä:", self.pisteet)
@@ -69,7 +69,7 @@ class Koiraseikkailu:
         print(f"Matkan aikana keräsit {self.pisteet} pistettä.")
         self.on_kaynnissa = False
 
-    # --- Valikkoteksti ---
+    # --- Aloitus valikkoteksti ---
     def valikkorivi(self):
         print(
             "\nValitse seuraava tehtävä:\n"

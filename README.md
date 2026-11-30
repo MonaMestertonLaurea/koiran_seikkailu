@@ -1,3 +1,6 @@
+# koiran_seikkailu
+
+
 ## Projektin esittely
 
 Koiran seikkailu on Pythonilla toteutettava interaktiivinen tekstipohjainen peli. Pelissä käyttäjä ohjaa koiraa valitsemalla erilaisia toimintoja valikosta. Koira voi esimerkiksi kävellä, kaivaa maata ja etsiä luuta.
