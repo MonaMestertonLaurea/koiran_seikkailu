@@ -1,5 +1,5 @@
 # koiran_seikkailu
-# 🐶 Koiran seikkailu
+
 
 ## Projektin esittely
 
