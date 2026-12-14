@@ -7,6 +7,7 @@ Koiran seikkailu on Pythonilla toteutettava interaktiivinen tekstipohjainen peli
 
 Pelin tarkoituksena on kerätä pisteitä tekemällä erilaisia toimintoja ja löytämällä esineitä. Ohjelma antaa käyttäjälle palautetta hänen tekemistään valinnoista.
 
+
 ## Toiminnot
 
 - Koiran kävelyttäminen
@@ -47,4 +48,4 @@ python main.py
 
 ## Videoesittely
 
-Lisätään tähän linkki projektin esittelyvideoon, kun video on valmis.
+Lisätään tähän linkki projektin esittelyvideoon, kun video on valmis. https://youtu.be/eUJr4nf-CyE
