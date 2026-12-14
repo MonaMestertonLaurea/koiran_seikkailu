@@ -47,8 +47,7 @@ python main.py
 - Vilma Toiviainen
 
 ## Videoesittely
-
-Lisätään tähän linkki projektin esittelyvideoon, kun video on valmis. https://youtu.be/eUJr4nf-CyE
+ https://youtu.be/eUJr4nf-CyE
 
 ## Vuokaavio
 
