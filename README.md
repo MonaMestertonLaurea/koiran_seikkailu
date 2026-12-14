@@ -49,3 +49,7 @@ python main.py
 ## Videoesittely
 
 Lisätään tähän linkki projektin esittelyvideoon, kun video on valmis. https://youtu.be/eUJr4nf-CyE
+
+## Vuokaavio
+
+[Katso pelin vuokaavio (PDF)](koiraseikkailu_vuokaavio.pdf)
